@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Graph Visualization</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <h1>Knowledge Graph</h1>
+        <p>Live view of courses, teachers, departments, and semesters</p>
+      </div>
+      <div class="actions">
+        <a class="btn-link" href="/">Back to Chat</a>
+      </div>
+    </header>
+
+    <div class="graph-wrapper">
+      <div class="graph-actions">
+        <button id="refreshBtn">Refresh Graph</button>
+      </div>
+      <div id="graphCanvas"></div>
+      <div id="graphStatus" class="graph-status">Ready.</div>
+    </div>
+  </div>
+
+  <script src="/graph.js"></script>
+</body>
+</html>

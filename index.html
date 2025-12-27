@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Course Assistant</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <h1>University Course Assistant</h1>
+        <p>Chatbot + Auto Knowledge Graph powered by Neo4j</p>
+      </div>
+      <div class="actions">
+        <button id="summaryBtn">Graph Summary</button>
+        <a class="btn-link" href="/graph">Graph Visualization</a>
+      </div>
+    </header>
+
+    <section class="chat-card">
+      <div id="chatLog" class="chat-log"></div>
+      <div class="input-row">
+        <input id="chatInput" type="text" placeholder="Ask: who teaches CSE411?" />
+        <button id="sendBtn">Send</button>
+      </div>
+      <div id="statusLine" class="status-line">Ready.</div>
+      <div class="sample">
+        Try: "who teaches CSE411", "CSE department courses", "Spring 2025 courses", "graph status".
+      </div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
